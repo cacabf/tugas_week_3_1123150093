@@ -96,6 +96,8 @@ angkatan: 2023,
 mhs2.daftarMatkul("Algoritma");
 mhs2.daftarMatkul("Basis Data");
 mhs2.daftarMatkul("Jaringan Komputer");
+mhs2.daftarMatkul("Sistem Operasi");
+mhs2.daftarMatkul("visual programming");
 mhs2.tampilkanData();
 print("Matkul yang diambil: ${mhs2.matkulDiambil}");
 }
